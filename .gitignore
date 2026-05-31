@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Foundry
+cache/
+out/
+broadcast/
+lib/
+.foundry/
+
+# Anything that looks like a secret
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
